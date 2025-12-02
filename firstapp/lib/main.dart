@@ -54,7 +54,8 @@ class _MyHomePageState extends State<MyHomePage> {
         child: Column(
           children: [
             Text("Change Calculation", style: TextStyle(fontFamily: "maa",
-            fontSize: 48, fontWeight: FontWeight.bold, fontStyle: FontStyle.italic, color: const Color.fromARGB(255, 102, 10, 152), backgroundColor: const Color.fromARGB(255, 168, 224, 253)),),
+            fontSize: 50, fontWeight: FontWeight.bold, fontStyle: FontStyle.italic, color: Colors.blue, backgroundColor: const Color.fromARGB(255, 171, 220, 245)),),
+            Image.asset("assets/snowman.png", height: 240,),
             Padding(
               padding: const EdgeInsets.all(8.0),
               child: priceTextField(),
