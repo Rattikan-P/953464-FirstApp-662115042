@@ -53,6 +53,7 @@ class _MyHomePageState extends State<MyHomePage> {
         padding: const EdgeInsets.all(16.0),
         child: Column(
           children: [
+            Text("Change Calculation", style: TextStyle(fontFamily: 'maa', fontSize: 48, fontWeight: FontWeight.bold, fontStyle: FontStyle.italic),),
             Padding(
               padding: const EdgeInsets.all(8.0),
               child: priceTextField(),
