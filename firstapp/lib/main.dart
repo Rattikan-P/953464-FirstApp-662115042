@@ -56,6 +56,7 @@ class _MyHomePageState extends State<MyHomePage> {
             Text("Change Calculation", style: TextStyle(fontFamily: "maa",
             fontSize: 50, fontWeight: FontWeight.bold, fontStyle: FontStyle.italic, color: Colors.blue, backgroundColor: const Color.fromARGB(255, 171, 220, 245)),),
             Image.asset("assets/snowman.png", height: 240,),
+            Image.network("https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyYXUxY3o4czAwenI1eTF4Z3ZpYnVtYXFvdG5oN3M2OXplb2xudXh5ZSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/cCOVfFwDI3awdse5A3/200.gif", height: 60,),
             Padding(
               padding: const EdgeInsets.all(8.0),
               child: priceTextField(),
