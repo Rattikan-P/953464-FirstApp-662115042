@@ -16,13 +16,9 @@ class _CalculatePageState extends State<CalculatePage> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        title: Text("Calculate Change"),
-      ),
-      body: Padding(
-        padding: const EdgeInsets.all(16.0),
+    return ListView(
+      children: [
+        Center(
         child: Column(
           children: [
             Text("Change Calculation", style: TextStyle(fontFamily: "maa",
@@ -49,6 +45,7 @@ class _CalculatePageState extends State<CalculatePage> {
           ],
         ),
       ),
+      ]
     );
   }
 
