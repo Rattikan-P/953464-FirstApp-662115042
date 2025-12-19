@@ -8,6 +8,7 @@ class ContactPage extends StatefulWidget {
 }
 
 class _ContactPageState extends State<ContactPage> {
+  List mydata = ['apple', 'banana', 'papaya'];
   @override
   Widget build(BuildContext context) {
     return ListView(
@@ -15,8 +16,23 @@ class _ContactPageState extends State<ContactPage> {
         Center(
           child: Column(
             children: [
-              Text("Rattikan Muangmoon"),
-              Text("@CAMT: CMU")
+              ListTile(
+                onTap: () {},
+                leading: Icon(Icons.abc_sharp),
+                title: Text(mydata[0]),
+                subtitle: Text("subtitle"),
+                trailing: FlutterLogo(),
+              ),
+              ListTile(
+                onTap: () {},
+                leading: FlutterLogo(),
+                title: Text(mydata[1]),
+              ),
+              ListTile(
+                onTap: () {},
+                leading: FlutterLogo(),
+                title: Text(mydata[2]),
+              ),
             ],
           ),
         )
