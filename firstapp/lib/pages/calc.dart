@@ -16,7 +16,8 @@ class _CalculatePageState extends State<CalculatePage> {
 
   @override
   Widget build(BuildContext context) {
-    return ListView(
+    return Scaffold(
+      body: ListView(
       children: [
         Center(
         child: Column(
@@ -46,6 +47,7 @@ class _CalculatePageState extends State<CalculatePage> {
         ),
       ),
       ]
+      ),
     );
   }
 

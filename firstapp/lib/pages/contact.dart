@@ -18,7 +18,7 @@ class _ContactPageState extends State<ContactPage> {
         onTap: () {
           Navigator.push(context, MaterialPageRoute(builder: (context) => const CalculatePage()));
         },
-        leading: Icon(Icons.access_alarm_outlined),
+        leading: Icon(Icons.star,color: const Color.fromARGB(255, 252, 191, 9),),
         title: Text(mydata[index]),
       );
     },
