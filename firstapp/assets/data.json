@@ -1,0 +1,17 @@
+[
+    {
+        "title":"What is a computer?",
+        "subtitle":"A computer is an electronic device that manipulates information, or data. It has the ability to store, retrieve, and process data.",
+        "image_url":"https://cdn.dribbble.com/userupload/21529429/file/original-2c2076618eff624e60a9e378a729bd69.gif"
+    },
+    {
+        "title":"What is Flutter",
+        "subtitle":"Flutter is an open source framework for building beautiful, natively compiled, multi-platform applications from a single codebase.",
+        "image_url":"https://promoalltest-blog.cdnpromo.com/wp-content/uploads/2021/11/My-Promo-video-68_1280x720.gif"
+    },
+    {
+        "title":"What is Dart?",
+        "subtitle":"Dart is a programming language, and Flutter is a framework within which it is used.",
+        "image_url":"https://static.vecteezy.com/system/resources/thumbnails/050/627/229/small/a-snowy-night-in-a-quaint-european-village-with-illuminated-houses-and-a-church-photo.jpeg"
+    }
+]
