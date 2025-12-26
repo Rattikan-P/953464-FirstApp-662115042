@@ -24,6 +24,7 @@ class _HomePageState extends State<HomePage> {
                 data[index]['title'],
                 data[index]['subtitle'],
                 data[index]['image_url'],
+                data[index]['detail']
               );
             },
             itemCount: data.length,
@@ -34,11 +35,17 @@ class _HomePageState extends State<HomePage> {
     );
   }
 
-  Widget MyBox(String title, String subtitle, String img_url) {
+  Widget MyBox(String title, String subtitle, String img_url, String detail) {
+    var v1, v2, v3, v4;
+    v1 = title;
+    v2 = subtitle;
+    v3 = img_url;
+    v4 = detail;
+
     return Container(
       margin: EdgeInsets.only(top: 20),
       padding: EdgeInsets.all(24),
-      height: 190,
+      // height: 190,
       decoration: BoxDecoration(
         color: Colors.redAccent[100],
         borderRadius: BorderRadius.circular(20),
@@ -71,7 +78,7 @@ class _HomePageState extends State<HomePage> {
               print("next page >>");
               Navigator.push(
                 context,
-                MaterialPageRoute(builder: (context) => DetailsPage()),
+                MaterialPageRoute(builder: (context) => DetailsPage(v1, v2, v3, v4)),
               );
             },
             style: TextButton.styleFrom(
